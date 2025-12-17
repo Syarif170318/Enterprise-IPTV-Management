@@ -1,0 +1,271 @@
+# ============================================
+# STRICT PORTFOLIO MODE - SOURCE CODE PROTECTION
+# ============================================
+# This .gitignore is configured for PORTFOLIO SHOWCASE ONLY
+# ALL source code files are IGNORED to protect NDA/Intellectual Property
+# ============================================
+
+# ============================================
+# IGNORE ALL SOURCE CODE FILES
+# ============================================
+
+# PHP Files
+*.php
+**/*.php
+
+# Python Files
+*.py
+**/*.py
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.py[cod]
+*$py.class
+
+# JavaScript Files
+*.js
+**/*.js
+*.jsx
+*.mjs
+*.cjs
+
+# TypeScript Files
+*.ts
+*.tsx
+
+# CSS Files
+*.css
+**/*.css
+*.scss
+*.sass
+*.less
+
+# HTML Files
+*.html
+**/*.html
+*.htm
+*.xhtml
+
+# SQL Files
+*.sql
+**/*.sql
+
+# Environment Files
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+
+# JSON Files (except package.json for reference, but we'll ignore all)
+*.json
+**/*.json
+
+# Configuration Files
+*.config
+*.conf
+*.ini
+*.yaml
+*.yml
+*.xml
+*.properties
+
+# ============================================
+# IGNORE ALL FOLDERS (except allowed ones)
+# ============================================
+
+# Ignore all root directories
+/app/
+/api_project/
+/artisan
+/bootstrap/
+/config/
+/database/
+/node_modules/
+/public/
+/resources/
+/routes/
+/storage/
+/tests/
+/vendor/
+/.git/
+/.github/
+
+# Ignore all subdirectories recursively
+**/app/
+**/api_project/
+**/bootstrap/
+**/config/
+**/database/
+**/node_modules/
+**/public/
+**/resources/
+**/routes/
+**/storage/
+**/tests/
+**/vendor/
+**/.git/
+**/.github/
+
+# ============================================
+# IGNORE SPECIFIC FILE TYPES
+# ============================================
+
+# Build and compiled files
+*.min.js
+*.min.css
+*.map
+/dist/
+/build/
+/public/build/
+/public/hot/
+
+# Log files
+*.log
+**/*.log
+logs/
+**/logs/
+
+# Cache files
+*.cache
+**/*.cache
+cache/
+**/cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Binary files
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+
+# IDE and editor files
+.idea/
+.vscode/
+.fleet/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Version control
+.git/
+.gitignore.backup
+.gitattributes
+
+# ============================================
+# ALLOW SPECIFIC FILES AND FOLDERS
+# ============================================
+# These files/folders are EXPLICITLY ALLOWED for portfolio showcase
+# ============================================
+
+# Allow README.md
+!README.md
+!/README.md
+
+# Allow LICENSE file
+!LICENSE
+!/LICENSE
+!LICENSE.*
+!/LICENSE.*
+
+# Allow images and screenshots folders
+!images/
+!/images/
+!images/**
+!/images/**
+!screenshots/
+!/screenshots/
+!screenshots/**
+!/screenshots/**
+!Screenshots/
+!/Screenshots/
+!Screenshots/**
+!/Screenshots/**
+!screenshot/
+!/screenshot/
+!screenshot/**
+!/screenshot/**
+!Screenshot/
+!/Screenshot/
+!Screenshot/**
+!/Screenshot/**
+
+# Allow image files in allowed folders
+!images/**/*.png
+!images/**/*.jpg
+!images/**/*.jpeg
+!images/**/*.gif
+!images/**/*.svg
+!images/**/*.webp
+!images/**/*.ico
+!screenshots/**/*.png
+!screenshots/**/*.jpg
+!screenshots/**/*.jpeg
+!screenshots/**/*.gif
+!screenshots/**/*.svg
+!screenshots/**/*.webp
+!Screenshots/**/*.png
+!Screenshots/**/*.jpg
+!Screenshots/**/*.jpeg
+!Screenshots/**/*.gif
+!Screenshots/**/*.svg
+!Screenshots/**/*.webp
+
+# ============================================
+# SECURITY NOTES
+# ============================================
+# 
+# This .gitignore is configured to PREVENT accidental commits of:
+# - All source code files (.php, .py, .js, .css, .html, .sql, .json, .env)
+# - All application folders (app/, config/, database/, routes/, etc.)
+# - All sensitive configuration files
+# - All build artifacts and dependencies
+#
+# ONLY the following are allowed:
+# - README.md (project documentation)
+# - LICENSE (license file)
+# - images/ or screenshots/ folders (portfolio images)
+#
+# BEFORE PUSHING TO GITHUB:
+# 1. Run: git status
+# 2. Verify ONLY README.md, LICENSE, and images/ are staged
+# 3. If you see ANY .php, .js, .py, or other source files, DO NOT PUSH
+# 4. Review: git diff --cached
+#
+# ============================================
+
+*.apk
