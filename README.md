@@ -1,5 +1,7 @@
 # 🏨 Enterprise IPTV Management Platform for Hospitality
 
+> **📌 Repository Note:** This repository contains **architecture documentation, system design, and portfolio materials** for an enterprise hospitality IPTV platform. Production application source code is proprietary and deployed in private repositories. For live middleware code, see **[iptv-ohip-middleware](https://github.com/Syarif170318/iptv-ohip-middleware)**.
+
 [![Laravel](https://img.shields.io/badge/Laravel-10.x-red.svg)](https://laravel.com)
 [![Vue.js](https://img.shields.io/badge/Vue.js-3.x-green.svg)](https://vuejs.org)
 [![PHP](https://img.shields.io/badge/PHP-8.1+-blue.svg)](https://php.net)
